@@ -14,15 +14,11 @@ Projeto desenvolvido em Power BI no contexto do desafio da DIO em parceria com o
 
 O projeto tem como objetivo transformar dados estruturados de Recursos Humanos em indicadores e análises visuais para apoio à tomada de decisão.
 
----
-
 ## Objetivo
 
 Desenvolver um dashboard de Gestão de Recursos Humanos utilizando Power BI, contemplando tratamento, modelagem, relacionamento e análise dos dados.
 
 O projeto demonstra a aplicação prática de conceitos de Business Intelligence, modelagem de dados, Power Query, DAX e visualização de informações.
-
----
 
 ## Dashboard
 
@@ -43,8 +39,6 @@ O dashboard foi desenvolvido em página única, com foco em uma apresentação o
 - Dependentes por empregado
 - Salário por departamento e sexo
 
----
-
 ## Modelo de dados
 
 O projeto utiliza um modelo relacional estruturado a partir de tabelas de Recursos Humanos.
@@ -59,8 +53,6 @@ Entre as entidades utilizadas estão:
 - Dependent
 
 Os relacionamentos foram configurados no modelo do Power BI para permitir a integração das informações e a construção das análises.
-
----
 
 ## Tratamento dos dados
 
@@ -77,8 +69,6 @@ Foram executadas etapas como:
 - preparação das tabelas para o modelo;
 - validação dos relacionamentos;
 - aplicação das alterações no modelo.
-
----
 
 ## 💡 Próximos Passos
 
@@ -99,8 +89,6 @@ Entre os principais relacionamentos utilizados estão:
 
 A configuração dos relacionamentos permitiu utilizar as informações de diferentes tabelas de forma integrada no dashboard.
 
----
-
 ## Indicadores apresentados
 
 | Indicador | Resultado |
@@ -110,8 +98,6 @@ A configuração dos relacionamentos permitiu utilizar as informações de difer
 | Total de projetos | 6 |
 | Total de dependentes | 7 |
 | Total de horas trabalhadas | 2 mil |
-
----
 
 ## Visualizações
 
@@ -131,8 +117,6 @@ Apresenta a distribuição dos dependentes associados aos empregados.
 
 Permite comparar a distribuição salarial entre departamentos e segmentos por sexo.
 
----
-
 ## Tecnologias e ferramentas
 
 - Power BI Desktop
@@ -144,23 +128,17 @@ Permite comparar a distribuição salarial entre departamentos e segmentos por s
 - Excel
 - GitHub
 
----
-
 ## Contexto do projeto
 
 Projeto desenvolvido como parte de uma atividade prática da plataforma DIO, em parceria com o Santander.
 
 A atividade teve como foco o desenvolvimento de uma solução de análise de dados utilizando Power BI, envolvendo preparação dos dados, modelagem, relacionamentos, indicadores e visualização.
 
----
-
 ## Resultado
 
 O resultado é um dashboard interativo de Gestão de Recursos Humanos, estruturado para apresentar indicadores e análises de forma objetiva, permitindo uma visão consolidada das informações disponíveis na base de dados.
 
 O projeto também demonstra a importância da preparação e da modelagem dos dados antes da construção dos indicadores e visualizações.
-
----
 
 ## Arquivos do projeto
 
@@ -175,18 +153,19 @@ O projeto também demonstra a importância da preparação e da modelagem dos da
 
 Engenharia Química | Qualidade & P&D | Dados | Power BI
 
-### 💻 Projetos e Portfólios
-* **Dev Hub:** [tozato-dev-hub.vercel.app](https://tozato-dev-hub.vercel.app)
-* **H-Folio:** [h-folio-psi.vercel.app](https://h-folio-psi.vercel.app)
----
-### 📊 Analytics e BI
-* **Aurora BI:** [aurora-bi-dio.lovable.app](https://aurora-bi-dio.lovable.app)
----
-### 🐙 Código e Repositórios
-* **GitHub:** [github.com/Rafael-TOZATO](https://github.com/Rafael-TOZATO)
----
-### 📝 Artigos e Publicações
-* **Medium:** [medium.com/@ornelas.tozato](https://medium.com/@ornelas.tozato)
----
-### 🎓 Certificações e Educação
-* **Microsoft Learn:** [Transcrito Oficial](https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209/transcript/dzo2wizrkx2853)
+## 📬 CONTATOS E PERFIS
+
+💻 **PROJETOS E PORTFÓLIOS**
+* Ecossistema de Aplicativos: [tozato-ai-core.vercel.app](https://tozato-ai-core.vercel.app)
+* H-Folio Professional: [h-folio-I0.vercel.app](https://h-folio-I0.vercel.app)
+
+🐙 **CÓDIGOS E REPOSITÓRIOS**
+* GitHub: [github.com/Rafael-TOZATO](https://github.com/Rafael-TOZATO)
+
+✍️ **ARTIGOS E PUBLICAÇÕES**
+* Medium: [medium.com/@ornelas.tozato](https://medium.com/@ornelas.tozato)
+* Comunidade DEV: [dev.to/rafaeltozato](https://dev.to/rafaeltozato)
+
+💼 **CONTATO**
+* LinkedIn: [linkedin.com/in/rafaeltozato81](https://www.linkedin.com/in/rafaeltozato81)
+* E-mail: ornelas.tozato@gmail.com
