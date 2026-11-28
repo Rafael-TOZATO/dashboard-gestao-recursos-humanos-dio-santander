@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Dashboard_IA_Banner.png" alt="Dashboard IA Banner" width="100%">
+  <img src="1795844000652.gif" alt="Dashbird — Uma Camada de Tradução Entre Dados e Decisão" title="Dashbird — Uma Camada de Tradução Entre Dados e Decisão" width="100%">
 </p>
 
 <p align="center">
